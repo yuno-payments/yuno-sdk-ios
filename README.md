@@ -53,6 +53,8 @@ Both products contain the same `SdkPayments` module, so `import SdkPayments` doe
 
 Modules work with both `SdkPayments` and `SdkPayments-Static` and register themselves when the app starts, so you don't need to call `register()`. Each provider's binary is downloaded from the provider's own release URL.
 
+`SdkPaymentsNetcetera` requires iOS 15. It gets the Netcetera 3DS SDK 2.7.x from Netcetera's Swift package (`netceteragroup/ios-3ds-sdk-spm`), so if your app or another of its dependencies also adds that package, its version requirement must allow a 2.7.x version.
+
 #### App Store upload warnings with `SdkPayments-Static`
 
 When you upload an app that uses `SdkPayments-Static` or a module, App Store Connect can show "Upload Symbols Failed" for `SdkPayments.framework` or a module framework. Xcode embeds a placeholder binary in static frameworks, and that placeholder has no dSYM. The SDK code is part of your app binary and its symbols are in your app's dSYM, so crash reports are still symbolicated. You can ignore these warnings.

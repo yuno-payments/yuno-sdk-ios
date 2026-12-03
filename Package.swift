@@ -26,6 +26,9 @@ let package = Package(
             name: "SdkAntifraudRiskified",
             targets: ["SdkAntifraudRiskifiedWrapper", "SdkAntifraudRiskifiedTarget"])
     ],
+    dependencies: [
+        .package(url: "https://github.com/netceteragroup/ios-3ds-sdk-spm", "2.7.0"..<"2.8.0")
+    ],
     targets: [
         .binaryTarget(
             name: "SdkPayments",
@@ -87,7 +90,7 @@ let package = Package(
             name: "SdkPaymentsNetceteraWrapper",
             dependencies: [
                 "SdkPaymentsNetcetera",
-                "ThreeDS_SDK"
+                .product(name: "ThreeDS_SDK", package: "ios-3ds-sdk-spm")
             ],
             path: "SdkPaymentsNetceteraWrapper",
             publicHeadersPath: "include"
@@ -98,13 +101,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "SdkPaymentsNetcetera",
-            url: "https://github.com/yuno-payments/yuno-sdk-ios/releases/download/sdkpaymentsnetcetera-1.0.0/SdkPaymentsNetcetera.xcframework.zip",
-            checksum: "1b7c72464d9512d5e2c9c4b106208c1b4d36a5294dfd35baf18205ee10ecfb2f"
-        ),
-        .binaryTarget(
-            name: "ThreeDS_SDK",
-            url: "https://nexus.extranet.netcetera.biz/nexus/repository/public-repository-maven/com/netcetera/nca-341-2/3ds-sdk/ios/release/2.6.01/ThreeDS_SDK.zip",
-            checksum: "90284f80dbad0258687d39a724d967f53d47db99cf4bfc3faaeee1fbe9671e2a"
+            url: "https://github.com/yuno-payments/yuno-sdk-ios/releases/download/sdkpaymentsnetcetera-1.1.0/SdkPaymentsNetcetera.xcframework.zip",
+            checksum: "aa7e92d596e1e19659b310283d9f6e676df70136dd1394acec5c8bfa30e87172"
         ),
         .target(
             name: "SdkAntifraudRiskifiedWrapper",
