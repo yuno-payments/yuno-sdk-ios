@@ -32,13 +32,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SdkPayments",
-            url: "https://github.com/yuno-payments/yuno-sdk-ios/releases/download/3.3.0/SdkPayments_SPM.xcframework.zip",
-            checksum: "a47b3422808a885d6af93e3a7520b5ac1fceef406f85395dcc39d9cc24136d09"
+            url: "https://github.com/yuno-payments/yuno-sdk-ios/releases/download/3.4.0/SdkPayments_SPM.xcframework.zip",
+            checksum: "41d97e2bddcc971f6a566606f1d4cc01c4ba814fba8226b524492d3e48e6d8ae"
         ),
         .binaryTarget(
             name: "SdkPayments-Static",
-            url: "https://github.com/yuno-payments/yuno-sdk-ios/releases/download/3.3.0/SdkPayments-Static.xcframework.zip",
-            checksum: "191f4cef92dd03288240aea73ecd946bac0d3e4a4451443cb9dcb63782793ce7"
+            url: "https://github.com/yuno-payments/yuno-sdk-ios/releases/download/3.4.0/SdkPayments-Static.xcframework.zip",
+            checksum: "2298f43e12f7ac19fe9095682b79603c8a645e879739d8b746bdaddbaeb29286"
         ),
         .target(
             name: "SdkAntifraudClearsaleWrapper",
